@@ -1,4 +1,4 @@
-# MEESKOND: Urbanstyle Sales analytics | NÄDAL: 0 | TEGELANE: Toomas Kask
+## MEESKOND: Sales analytics | NÄDAL: 0 | TEGELANE: Toomas Kask
 
 ## HELLO, URBANSTYLE!
 * [Github](https://github.com/kristinapiltjai/urbanstyle-Sales-Analytics)
