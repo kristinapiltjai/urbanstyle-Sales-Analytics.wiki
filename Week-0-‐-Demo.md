@@ -2,12 +2,12 @@
 
 Sellel nädalal tõime kogu meeskonna ühtsesse tehnilisse ja kommunikatsiooni ruumi. Seadistasime koos tööriistad ning sõlmisime kokkulepped. 
 
-VS Code (koodi kirjutamine) <-> Github (koodihoidla) <-> Supabase (andmebaas) <-> Notebook LM (ettevõtte kontekst AI jaoks)
+VS Code (koodi kirjutamine) <-> Github (koodi ja informatsioni hoidla) <-> Supabase (andmebaas) <-> Notebook LM (ettevõtte kontekst AI jaoks)
 
 ## HELLO, URBANSTYLE!
 * [Github](https://github.com/kristinapiltjai/urbanstyle-Sales-Analytics)
-<img width="500" height="300" alt="Charter" src="https://github.com/user-attachments/assets/95fc077e-f815-4d99-be9b-c84c58184db2" />
 <img width="500" height="300" alt="Readme" src="https://github.com/user-attachments/assets/42e9e870-8b5a-434d-a8a9-e6adbc2a45e3" />
+<img width="500" height="300" alt="Charter" src="https://github.com/user-attachments/assets/95fc077e-f815-4d99-be9b-c84c58184db2" />
 
 ***
 
