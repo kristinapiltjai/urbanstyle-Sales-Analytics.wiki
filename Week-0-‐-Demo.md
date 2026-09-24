@@ -1,5 +1,8 @@
 ## MEESKOND: Sales analytics | NÄDAL: 0 | TEGELANE: Toomas Kask
 
+Sellel nädalal tõime kogu meeskonna ühtsesse tehnilisse ja kommunikatsiooni ruumi. Seadistasime tööriistad ning sõlmisime kokkulepped. 
+VS Code (koodi kirjutamine) <-> Github (koodihoidla) <-> Supabase (andmebaas) <-> Notebook LM (ettevõtte kontekst AI jaoks)
+
 ## HELLO, URBANSTYLE!
 * [Github](https://github.com/kristinapiltjai/urbanstyle-Sales-Analytics)
 <img width="500" height="300" alt="Charter" src="https://github.com/user-attachments/assets/95fc077e-f815-4d99-be9b-c84c58184db2" />
