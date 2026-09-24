@@ -22,5 +22,5 @@ Charter Supabase´is
 ## KOKKUVÕTE:
 
 - SUURIM ÜLLATUS: Seekord pigem üllatusi ei olnud
-- SOOVITUS TOOMASELE: [1-2 lauset]
+- SOOVITUS TOOMASELE: Lets Go!
 - PUUDUVAD ANDMED: Ettevõtte andmebaasi tabelid ja kirjed (nt: kliendid, müügid, tooted, jms.)
