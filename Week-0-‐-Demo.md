@@ -1,6 +1,7 @@
 ## MEESKOND: Sales analytics | NÄDAL: 0 | TEGELANE: Toomas Kask
 
 Sellel nädalal tõime kogu meeskonna ühtsesse tehnilisse ja kommunikatsiooni ruumi. Seadistasime koos tööriistad ning sõlmisime kokkulepped. 
+
 VS Code (koodi kirjutamine) <-> Github (koodihoidla) <-> Supabase (andmebaas) <-> Notebook LM (ettevõtte kontekst AI jaoks)
 
 ## HELLO, URBANSTYLE!
